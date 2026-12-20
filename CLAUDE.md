@@ -17,7 +17,7 @@ Every sub-signal function in Modules 3–7 returns:
 ```
 This tuple feeds both the composite scorer and explainability. Do not deviate per module.
 
-## Pipeline (Global Development Pipeline — Design-First)
+## Pipeline (Global Development Rules — Design-First)
 
 - One directive per module: `directives/TASK-###_*.md` (001–013 engine, all merged; 014–022 ML overlay, DRAFT).
 - Before implementing a TASK: Architect writes ADR at `directives/adr/TASK-###_*.md` from the directive + spec. Human approves ADR before code.
